@@ -3,8 +3,9 @@
 
 Press Windows Key and R. A Run dialog should appear.
 
-Type %AppData%\1604Launcher like seen below.
-![Screenshot 2023-05-31 124553](https://github.com/Dan2TDMJace/1605Launcher/assets/112831108/5305daad-689a-4106-97e6-8be19cb6e06c)
+Type %AppData%\1605Launcher like seen below.
+![Screenshot 2023-11-12 113215](https://github.com/Dan2TDMJace/1605Launcher/assets/112831108/2acc6f55-be43-435f-87fe-028fc0fea6a5)
+
 
 Press Enter.
 
